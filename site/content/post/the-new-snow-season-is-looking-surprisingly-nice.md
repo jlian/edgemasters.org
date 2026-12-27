@@ -4,7 +4,7 @@ date: 2026-12-26T15:00:00.000Z
 description: >-
   After a slow, soggy November, the Pacific Northwest dumped feet of snow the
   week before Christmas. The season arrived late, but it showed up.
-image: img/snow-season-2026.png
+image: /img/snow-season-2026.png
 type: post
 ---
 
